@@ -1,7 +1,7 @@
 # Random Password Generator
 
 ## About
-This is a simple Python program that generates random passwords based on the user's selected character types and desired password length.
+This is a Python program that generates random passwords based on the user's selected character types and desired password length.
 
 ## Technologies Used
 - Python
